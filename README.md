@@ -2,7 +2,7 @@
 
 makes guns from old mods go *bang* instead of *bangbangbangbangbangbangbangbang* when you click once. for SPT 5.0.
 
-**DISCLAIMER: this is vibecoded slop.** it's also brand new and hasn't been confirmed in game yet. protect your ears.
+**DISCLAIMER: this is vibecoded slop.** protect your ears.
 
 ## the problem
 claude was porting Eco's Attachment Emporium to SPT 5.0 for me, everything was going fine until i fired one single shot out of the kochevnik and got half a mag of noise.
