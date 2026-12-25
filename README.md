@@ -5,7 +5,7 @@ makes guns from old mods go *bang* instead of *bangbangbangbangbangbangbangbang*
 **DISCLAIMER: this is vibecoded slop.** it's also brand new and hasn't been confirmed in game yet. protect your ears.
 
 ## the problem
-i was porting Eco's Attachment Emporium to SPT 5.0 for myself. everything was going fine until i fired one single shot out of the kochevnik and got half a mag of noise.
+claude was porting Eco's Attachment Emporium to SPT 5.0 for me, everything was going fine until i fired one single shot out of the kochevnik and got half a mag of noise.
 
 turns out old tushonka stored automatic fire as one long recording of 16 shots, and cut it off when you let go of the trigger. 5.0 wants a separate recording for every shot. so it takes that old recording and plays **the entire thing, for every bullet**. over 30 guns did this.
 
