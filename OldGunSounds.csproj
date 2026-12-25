@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>OldGunSounds</AssemblyName>
+    <RootNamespace>OldGunSounds</RootNamespace>
+    <Version>1.0.0</Version>
+    <LangVersion>latest</LangVersion>
+    <Nullable>disable</Nullable>
+    <GenerateDependencyFile>false</GenerateDependencyFile>
+    <!-- Your SPT 5.0 folder. It must have been launched once so BepInEx/interop exists -->
+    <SPTPath Condition="'$(SPTPath)' == ''">D:\spt5</SPTPath>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Reference Include="$(SPTPath)/BepInEx/core/BepInEx.*.dll;$(SPTPath)/BepInEx/core/0Harmony.dll;$(SPTPath)/BepInEx/core/Il2CppInterop.Common.dll;$(SPTPath)/BepInEx/core/Il2CppInterop.Runtime.dll;$(SPTPath)/BepInEx/core/SemanticVersioning.dll" Private="false" />
+    <Reference Include="$(SPTPath)/BepInEx/interop/*.dll" Exclude="$(SPTPath)/BepInEx/interop/__Generated.dll" Private="false" />
+    <Reference Include="$(SPTPath)/BepInEx/plugins/sptushonka/SPTushonka.*.dll" Private="false" />
+  </ItemGroup>
+
+</Project>
